@@ -44,6 +44,9 @@ a :focus{
 .menu a{
    display: block;
 }
+.logo{
+   width: 180px;
+}
 .cabecera{
    background-color: #1B2A4A;
    position: sticky;
